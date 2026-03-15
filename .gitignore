@@ -1,0 +1,14 @@
+config/config.yaml
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+dataset/
+index/
+evaluation_results*.json
+
+.DS_Store
+analyze_results.py
+test_eval_fix.py
